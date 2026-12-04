@@ -16,7 +16,7 @@ import { usePracticeAudio } from "./usePracticeAudio";
 
 type Screen = "home" | "practice" | "history" | "result" | "settings";
 type Audio = ReturnType<typeof usePracticeAudio>;
-const privacyUrl = process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || "https://www.seorilabs.com/privacy/";
+const privacyUrl = process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || "https://www.seorilabs.com/en/apps/fretrelay/privacy/";
 
 function Comparison({ phrase, exercise, audio, t }: { phrase: Phrase; exercise: Exercise; audio: Audio; t: Translate }) {
   const source = phraseAudio[phrase.id];

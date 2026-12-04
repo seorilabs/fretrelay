@@ -10,12 +10,17 @@
     "local-practice-history",
     "history-banner"
   ],
-  "environments": ["dev"],
+  "environments": [
+    "dev"
+  ],
   "redesign": true,
   "foundationRerun": true,
   "floorOverrides": [],
   "release": {
-    "markets": ["google-play"],
-    "until": "test-track"
+    "markets": [
+      "google-play"
+    ],
+    "until": "public",
+    "rollout": 1
   }
 }
