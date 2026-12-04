@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "regressionPaths": ["pnpm-lock.yaml", "apps/mobile/app.config.ts", "apps/mobile/package.json"],
+  "features": [
+    {"id":"phrase-bank","core":true,"paths":["packages/product-core/src/phrase-bank.json","packages/product-core/src/phrases.ts"]},
+    {"id":"two-position-practice","core":true,"paths":["packages/product-core/src/practice.ts","apps/mobile/src/App.tsx","apps/mobile/src/ui.tsx"]},
+    {"id":"fingering-comparison","core":true,"paths":["apps/mobile/src/App.tsx","apps/mobile/src/ui.tsx","apps/mobile/src/i18n/**"]},
+    {"id":"audio-playback","core":true,"foundation":true,"paths":["apps/mobile/app.config.ts","apps/mobile/src/usePracticeAudio.ts","apps/mobile/assets/audio/**"]},
+    {"id":"local-practice-history","core":true,"foundation":true,"paths":["apps/mobile/src/practice-storage.ts","apps/mobile/src/platform.tsx","apps/mobile/src/platform.web.tsx"]},
+    {"id":"history-banner","core":false,"foundation":true,"paths":["apps/mobile/src/platform.tsx","apps/mobile/src/platform.web.tsx","apps/mobile/src/App.tsx"]}
+  ]
+}

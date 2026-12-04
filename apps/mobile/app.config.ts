@@ -1,10 +1,10 @@
 import type { ExpoConfig } from "expo/config";
 import { createSeoriExpoPlugins } from "@seorilabs/expo-release-plugin";
 
-const APP_NAME = process.env.EXPO_PUBLIC_APP_NAME || "AdApp Starter";
-const APP_SLUG = process.env.EXPO_PUBLIC_APP_SLUG || "ad-app-starter";
-const ANDROID_PACKAGE = process.env.EXPO_PUBLIC_ANDROID_PACKAGE || "com.seorilabs.adappstarter";
-const IOS_BUNDLE_ID = process.env.EXPO_PUBLIC_IOS_BUNDLE_ID || "com.seorilabs.adappstarter";
+const APP_NAME = process.env.EXPO_PUBLIC_APP_NAME || "FretRelay";
+const APP_SLUG = process.env.EXPO_PUBLIC_APP_SLUG || "fretrelay";
+const ANDROID_PACKAGE = process.env.EXPO_PUBLIC_ANDROID_PACKAGE || "com.seorilabs.fretrelay";
+const IOS_BUNDLE_ID = process.env.EXPO_PUBLIC_IOS_BUNDLE_ID || "com.seorilabs.fretrelay";
 
 const config: ExpoConfig = {
   name: APP_NAME,
@@ -17,7 +17,7 @@ const config: ExpoConfig = {
     package: ANDROID_PACKAGE,
     adaptiveIcon: {
       foregroundImage: "./assets/adaptive-icon.png",
-      backgroundColor: "#0F172A",
+      backgroundColor: "#142B25",
     },
     blockedPermissions: [
       "android.permission.RECORD_AUDIO",
@@ -34,12 +34,15 @@ const config: ExpoConfig = {
         "This identifier will be used to deliver more relevant ads and keep the app free.",
     },
   },
-  plugins: createSeoriExpoPlugins({
-    splashBackgroundColor: "#0F172A",
-    splashImage: "./assets/splash-icon.png",
-    adMobAndroidAppId: process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID,
-    adMobIosAppId: process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID,
-  }),
+  plugins: [
+    ...createSeoriExpoPlugins({
+      splashBackgroundColor: "#142B25",
+      splashImage: "./assets/splash-icon.png",
+      adMobAndroidAppId: process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID,
+      adMobIosAppId: process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID,
+    }),
+    ["expo-audio", { recordAudioAndroid: false, microphonePermission: false, enableBackgroundPlayback: false, enableBackgroundRecording: false }],
+  ],
   extra: {
     appSlug: APP_SLUG,
     privacyPolicyUrl:

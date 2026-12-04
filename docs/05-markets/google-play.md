@@ -1,9 +1,8 @@
 # Google Play 출시 원장
 
-- 소유 개발자 계정: `Seolee Apps` (`wellknowngeek@gmail.com`, ID `5547060480954653351`)
-- 패키지명: `확정 필요`
-- 수익화: 무료 배포, Play Billing 없음, AdMob 광고 있음(`ads: true`)
-- 개인정보처리방침 URL: `https://www.seorilabs.com/privacy/` (앱 전용 정책이 필요하면 `/apps/<slug>/privacy/` 배포 후 HTTP 200 확인)
-- 연락처 이메일: `cs@seorilabs.com`
-- 데이터 안전(Data Safety): 계정 수집 없음, 온디바이스 로컬 저장 + 전체 삭제 경로 제공, Google Mobile Ads SDK의 기기·광고 ID·진단 정보 수집/공유 신고
-- 자동 업로드: `.github/workflows/deploy-google-play.yml` (`ubuntu-latest` + WIF keyless + `scripts/prepare-native.mjs`)
+- 계정은 Seori Apps 개인 개발자 계정 `5547060480954653351`이다. 첫 배포의 끝 지점은 내부 테스트다.
+- 패키지는 `com.seorilabs.fretrelay`다. 무료 앱으로 Play Billing 없이 AdMob을 사용한다.
+- 녹음이나 고객 계정 기능을 사용하지 않는다. 학습 기록은 로컬 SQLite에 저장한다. 사용자는 설정에서 로컬 기록을 지울 수 있다.
+- 스토어 데이터 보안 양식은 광고 SDK의 출시 후보 설정과 Google의 데이터 공개 자료를 대조한 뒤 제출한다. 콘텐츠 등급은 실제 기능과 대상 연령에 맞춰 Play Console에서 작성한다.
+- 개인정보처리방침은 [Seorilabs 공통 안내](https://www.seorilabs.com/privacy/)다. 연락처는 `cs@seorilabs.com`이다.
+- 업로드는 저장소의 `Deploy Google Play`와 중앙 릴리스 검증기를 사용한다.

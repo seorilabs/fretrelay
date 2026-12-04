@@ -1,10 +1,7 @@
-# 제품 기획서 (Product Spec)
+# FretRelay 제품 범위
 
-- 앱 식별자(slug): `확정 필요`
-- 영문 앱 이름 (기본): `확정 필요`
-- 한글 앱 이름: `확정 필요`
-- 핵심 해결 과제(Core Job): `확정 필요`
-- 타깃 ASO 영어 키워드 3개: `확정 필요`
-- 운영 지속성(OPS): 오프라인 우선, 외부 API 의존 없음, 월 수작업 데이터 갱신 0건
-- 대체 수단 대비 우위: `확정 필요`
-- 독립성 확인(기존 사내 앱과 겹치지 않는 도메인·UI·데이터 구조): `확정 필요`
+- 앱 식별자 `fretrelay`, 영문 표시명 `FretRelay`, Android 패키지 `com.seorilabs.fretrelay`.
+- 사용자는 짧은 멜로디를 듣고 화면 지판의 첫 구역에서 찾은 뒤, 다른 구역에서도 같은 음높이와 순서로 다시 친다. 마지막에 두 운지를 비교한다.
+- 연습, 결과와 복습은 기기에 저장한다. 음원을 앱과 함께 제공하므로 인터넷 없이 전 과정을 수행할 수 있다.
+- 핵심 영어 검색어 후보는 `guitar fretboard trainer`, `guitar melody ear training`, `guitar position practice`다.
+- 2026-12-04 사용자가 출시명 `FretRelay`, 두 구역 훈련 콘셉트와 Google Play 내부 테스트까지의 범위를 승인했다. 구체적인 화면·기술·인수조건은 [구현 설계](../design/2026-12-04-fretrelay-v1/design.md)와 [테스트 계획](../design/2026-12-04-fretrelay-v1/test-plan.json)에 둔다.
