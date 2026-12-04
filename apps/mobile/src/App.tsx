@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { BackHandler, Linking, ScrollView, Text, View } from "react-native";
+import { BackHandler, Linking, Platform, ScrollView, Text, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import {
@@ -140,6 +140,7 @@ function PracticeApp() {
   };
 
   useEffect(() => {
+    if (Platform.OS !== "android") return;
     const sub = BackHandler.addEventListener("hardwareBackPress", () => {
       if (screen === "home") return false;
       audio.stop();
