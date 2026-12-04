@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "level": "L3",
+  "baseline": null,
+  "changedFeatures": [
+    "phrase-bank",
+    "two-position-practice",
+    "fingering-comparison",
+    "audio-playback",
+    "local-practice-history",
+    "history-banner"
+  ],
+  "environments": ["dev"],
+  "redesign": true,
+  "foundationRerun": true,
+  "floorOverrides": [],
+  "release": {
+    "markets": ["google-play"],
+    "until": "test-track"
+  }
+}
