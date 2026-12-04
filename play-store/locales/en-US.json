@@ -1,5 +1,5 @@
 {
-  "title": "AdApp Starter (<= 30 chars)",
-  "shortDescription": "Offline-first utility with zero account required. (<= 80 chars)",
-  "fullDescription": "Replace with product-specific, honest ASO copy in English (<= 4000 chars).\n\n- Works 100% offline with local storage\n- No account or forced subscription\n- Local JSON backup and instant data deletion"
+  "title": "FretRelay: Guitar Ear Trainer",
+  "shortDescription": "Hear a melody and play it in two positions on a virtual guitar fretboard.",
+  "fullDescription": "Listen to a short guitar melody and tap it back on the fretboard. Then find those same pitches in a different part of the neck. Compare the two fingerings and hear the melody as the notes are highlighted.\n\nPractice with 36 original phrases in standard six-string tuning. Listen again, compare an incorrect note with the target, or reveal an example fingering. Review missed phrases and resume a set where you left off.\n\nReference sounds and practice history are stored on the device. The drills work offline, with a left-handed layout and no sign-in or microphone needed."
 }

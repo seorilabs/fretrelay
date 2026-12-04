@@ -5,7 +5,7 @@
   "defaultLanguage": "en-US",
   "appName": {
     "en": "FretRelay",
-    "ko": "확정 필요"
+    "ko": "FretRelay"
   },
   "contact": {
     "email": "cs@seorilabs.com",
@@ -15,7 +15,7 @@
   "monetization": {
     "playBilling": false,
     "ads": true,
-    "adNetwork": "AdMob + Open Bidding Mediation",
+    "adNetwork": "AdMob",
     "umpConsent": true
   },
   "release": {
